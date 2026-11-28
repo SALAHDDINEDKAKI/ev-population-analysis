@@ -1,0 +1,6 @@
+spicy
+seaborn
+pandas
+sqlalchemy
+matplotlib
+dotenv
